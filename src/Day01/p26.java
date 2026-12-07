@@ -16,7 +16,7 @@ public class p26 {
 		
 		int index=linearsearch(ar, n, l);
 		
-		System.out.println(index);
+		System.out.println("Found at position " +index);
 	}
 	
 	public static int linearsearch(int [] ar,int n,int l) {

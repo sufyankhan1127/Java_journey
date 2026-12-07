@@ -28,19 +28,18 @@ public class p20 {
 			
 			while(temp>0) {
 				int digit=temp%10;
-//				int power=1;
-				/*for(int j=0;j<count;j++) {
+				int power=1;
+				for(int j=0;j<count;j++) {
 					power=power*digit;
-				}*/
-				int power=(int) Math.pow(digit, count);
-				
+				}
 				sum=sum+power;
 				temp=temp/10;
 			}
 			
 			if(sum==original) {
-				System.out.println(original);
+				System.out.println("Armstrong Number"+ i);
 			}
+			
 		}
 
 	}

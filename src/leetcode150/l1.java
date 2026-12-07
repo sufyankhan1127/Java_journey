@@ -21,24 +21,22 @@ public class l1 {
 	
 	public static void returnnewArray(Scanner scan) {
 		int n=scan.nextInt();
-		int [] ar=new int[n];
+		int[] a=new int[n];
 		for(int i=0;i<n;i++) {
-			ar[i]=scan.nextInt();
+			a[i]=scan.nextInt();
 		}
 		
 		int value=scan.nextInt();
-		
 		int count=0;
-		
 		for(int i=0;i<n;i++) {
-			if(ar[i]!=value) {
-				ar[count]=ar[i];
+			if(a[i]!=value) {
+				a[count]=a[i];
 				count++;
 			}
 		}
 		
 		for(int i=0;i<count;i++) {
-			System.out.print(ar[i]+" ");
+			System.out.print(a[i]+" ");
 		}
 	}
 

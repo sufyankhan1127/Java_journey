@@ -31,6 +31,7 @@ public class p15 {
 		}
 		System.out.println(s.length());
 		System.out.println(count);
+		System.out.println(s);
 	}
 
 }

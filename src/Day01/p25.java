@@ -25,17 +25,16 @@ public class p25 {
 	}
 	
 	public static void FibArray(int[] ar,int n) {
-		for(int i=0;i<2*n+1;i++) {
-			int first=0;
-			int second=1;
-			
-			for(int j=0;j<2*n+1;j++) {
-				ar[j]=first;
-				int next=first+second;
-				first=second;
-				second=next;
-			}
+		int first=0;
+		int second=1;
+
+		for(int j=0;j<2*n+1;j++) {
+			ar[j]=first;
+			int next=first+second;
+			first=second;
+			second=next;
 		}
+
 		
 		int sum=0;
 		

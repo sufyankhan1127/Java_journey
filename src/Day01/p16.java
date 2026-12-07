@@ -16,6 +16,8 @@ public class p16 {
 		printDesOut(factorial);
 		
 	}
+	
+	//method recursion
 	public static long printfact(int n) {
 		
 		while(n==0 || n==1) {

@@ -55,22 +55,23 @@ public class l3 {
 		int n=scan.nextInt();
 		int[] ar=new int[n];
 		for(int i=0;i<n;i++) {
-			System.out.println("Enter the "+(i+1)+"th element");
+			System.out.println("Enter the element "+(i+1));
 			ar[i]=scan.nextInt();
 		}
 		
 		int k=1;
-		for(int i=1;i<ar.length;i++) {
-			if(ar[i]!=ar[k-1]) {
+		for(int i=1;i<n;i++) {
+			if(ar[i]!=ar[i-1]) {
 				ar[k]=ar[i];
 				k++;
 			}
 		}
 		
-		System.out.println("Unique Elements: " +k);
+		
+		System.out.println("Unique elements are :"+k);
 		
 		for(int i=0;i<k;i++) {
-			System.out.print(ar[i]+" ");
+			System.out.print(ar[i]+", ");
 		}
 	}
 

@@ -35,7 +35,7 @@ public class p24 {
 			
 		}
 		
-//		System.out.println(sum);
+		System.out.println(sum);
 		
 	}
 

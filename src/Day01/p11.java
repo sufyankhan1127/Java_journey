@@ -1,4 +1,4 @@
-//print non repeating characters
+//print non repeating characters only once in string
 //input:programming
 //output:poain
 

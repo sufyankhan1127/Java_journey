@@ -18,7 +18,7 @@ public class p28 {
 		
 		int result=recursivesearch(ar,l,r, n, x);
 		
-		System.out.println(result);
+		System.out.println("Found at pos "+result);
 	}
 	
 	public static int recursivesearch(int [] ar,int l,int r,int n,int x) {
